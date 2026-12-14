@@ -8,4 +8,4 @@ Jogo de adivinhar um número secreto de 1 a 10, com dicas de maior ou menor e co
 - Sortear número em JavaScript: `Math.floor(Math.random() * 10) + 1`
 - Escolher cores da página: fundo preto, título laranja
 
-Feito pela Tainara , nas minhas aulas de TI.
+Feito pela Tainara com ajuda da Pipa, nas minhas aulas de TI.
